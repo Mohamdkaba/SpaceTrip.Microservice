@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36717.8
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SpaceTrip.Microservices", "SpaceTrip.Microservices.csproj", "{483B9945-703A-49B1-96D0-77DE8C28B9A2}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SpaceTrip.ApiGateway", "..\SpaceTrip.ApiGateway\SpaceTrip.ApiGateway.csproj", "{DEBBE323-796B-4BA2-80E9-F4EA27873A8E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{483B9945-703A-49B1-96D0-77DE8C28B9A2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{483B9945-703A-49B1-96D0-77DE8C28B9A2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{483B9945-703A-49B1-96D0-77DE8C28B9A2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{483B9945-703A-49B1-96D0-77DE8C28B9A2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DEBBE323-796B-4BA2-80E9-F4EA27873A8E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DEBBE323-796B-4BA2-80E9-F4EA27873A8E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DEBBE323-796B-4BA2-80E9-F4EA27873A8E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DEBBE323-796B-4BA2-80E9-F4EA27873A8E}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {9A3C28BD-93E9-487B-9907-EBF8FF30BBD5}
+	EndGlobalSection
+EndGlobal
